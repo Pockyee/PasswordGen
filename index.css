@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    background-color: #1F2937;
+    font-family: "Inter";
+    color: white;
+}
+
+h1 {
+    font-family: "Karla", sans-serif;
+    font-weight: 800;
+    margin: 0;
+    padding: 0;
+}
+
+#random {
+    color: #4ADF86;
+}
+
+#input {
+    display: block;
+    width: auto;
+    margin: 115px 52px auto 52px;
+    border-bottom: #2F3E53 solid;
+}
+
+p{
+    color: #D5D4D8;
+    font-size: 20px;
+    margin: 10px 0;
+
+}
+
+#gen{
+    margin: 30px 0;
+    color: #D5D4D8;
+    font-size: 20px;
+}
+
+#btn-gen {
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    color: white;
+    background-color: #10B981;
+    border: 0;
+}
+
+#output {
+    display: flex;
+    gap: 24px;  
+    margin: auto 52px;
+}
+.pw {
+    background-color: #273549;
+    border: 0;
+    flex: 1;
+    line-height: 39px;
+    min-height: 39px;
+    text-align: center;
+    border-radius: 6px;
+    color: #55F991;
+    font-size: 16px;
+}

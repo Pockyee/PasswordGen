@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Karla:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="input">
+            <h1>Generate a</h1>
+            <h1 id="random">random password</h1>
+            <p>Never use an insecure  password again.</p>
+            <div id="gen">
+                <label>
+                    Password length: <span id="val">8</span>
+                </label><br>
+                <input
+                id="slider"
+                type="range"
+                min="1"
+                max="15"
+                step="1"
+                value="8"
+                list="ticks"
+                /><br>
+                <label class="switch">
+                    <input type="checkbox" id="sb">
+                    <span class="symbols">Including symbols</span>
+                </label><br>
+                <label class="switch">
+                    <input type="checkbox" id="nb">
+                    <span class="numbers">Including numbers</span>
+                </label><br>
+                <button id="btn-gen">Generate passwords</button>
+            </div>
+        </div>
+        <div id="output">
+            <p class="pw" id="pw1"></p>
+            <p class="pw" id="pw2"></p>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
